@@ -1,0 +1,4 @@
+numpy
+skyfield>=1.55
+skyfield-data
+reportlab

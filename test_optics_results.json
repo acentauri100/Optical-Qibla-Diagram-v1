@@ -1,0 +1,366 @@
+{
+  "report": [
+    {
+      "angle": 0,
+      "length": 25,
+      "measured": 359.9228432900528,
+      "visible": 25,
+      "err": 0.07715670994718948,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 0,
+      "length": 45,
+      "measured": 359.98391756874713,
+      "visible": 45,
+      "err": 0.016082431252925744,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 0,
+      "length": 65,
+      "measured": 359.9799174429321,
+      "visible": 65,
+      "err": 0.020082557067894413,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 0,
+      "length": 95,
+      "measured": 359.9847842703204,
+      "visible": 71,
+      "err": 0.015215729679539436,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 11.5,
+      "length": 25,
+      "measured": 11.471817867645598,
+      "visible": 25,
+      "err": 0.0281821323544591,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 11.5,
+      "length": 45,
+      "measured": 11.483357202579043,
+      "visible": 45,
+      "err": 0.016642797420900024,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 11.5,
+      "length": 65,
+      "measured": 11.47884776680013,
+      "visible": 65,
+      "err": 0.02115223319992765,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 11.5,
+      "length": 95,
+      "measured": 11.474904316371578,
+      "visible": 71,
+      "err": 0.025095683628478582,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 43,
+      "length": 25,
+      "measured": 42.973911344929036,
+      "visible": 25,
+      "err": 0.026088655070907407,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 43,
+      "length": 45,
+      "measured": 42.968941335455554,
+      "visible": 45,
+      "err": 0.031058664544389103,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 43,
+      "length": 65,
+      "measured": 42.967162784129755,
+      "visible": 65,
+      "err": 0.03283721587024502,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 43,
+      "length": 95,
+      "measured": 42.96903215990284,
+      "visible": 71,
+      "err": 0.03096784009721887,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 89,
+      "length": 25,
+      "measured": 89.09273133440018,
+      "visible": 25,
+      "err": 0.0927313344002414,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 89,
+      "length": 45,
+      "measured": 89.03213785860055,
+      "visible": 45,
+      "err": 0.03213785860054941,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 89,
+      "length": 65,
+      "measured": 89.01444375793892,
+      "visible": 65,
+      "err": 0.014443757938920498,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 89,
+      "length": 95,
+      "measured": 89.00713023918638,
+      "visible": 71,
+      "err": 0.007130239186381004,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 132,
+      "length": 25,
+      "measured": 131.97488323331112,
+      "visible": 25,
+      "err": 0.02511676668882501,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 132,
+      "length": 45,
+      "measured": 131.999756172741,
+      "visible": 45,
+      "err": 0.0002438272590552515,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 132,
+      "length": 65,
+      "measured": 132.00396952298877,
+      "visible": 65,
+      "err": 0.003969522988768404,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 132,
+      "length": 95,
+      "measured": 132.00224190243182,
+      "visible": 71,
+      "err": 0.0022419024318196534,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 178,
+      "length": 25,
+      "measured": 177.98868968920556,
+      "visible": 25,
+      "err": 0.011310310794442557,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 178,
+      "length": 45,
+      "measured": 177.99312331580393,
+      "visible": 45,
+      "err": 0.006876684196072347,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 178,
+      "length": 65,
+      "measured": 177.97746479520367,
+      "visible": 65,
+      "err": 0.02253520479632698,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 178,
+      "length": 95,
+      "measured": 177.98474430741305,
+      "visible": 71,
+      "err": 0.015255692586947589,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 227.2,
+      "length": 25,
+      "measured": 227.17523371107097,
+      "visible": 25,
+      "err": 0.024766288928958602,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 227.2,
+      "length": 45,
+      "measured": 227.16806186029294,
+      "visible": 45,
+      "err": 0.03193813970710835,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 227.2,
+      "length": 65,
+      "measured": 227.17724445271517,
+      "visible": 65,
+      "err": 0.022755547284759814,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 227.2,
+      "length": 95,
+      "measured": 227.17845607135257,
+      "visible": 71,
+      "err": 0.0215439286473611,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 270,
+      "length": 25,
+      "measured": 270.00502306032695,
+      "visible": 25,
+      "err": 0.005023060326948325,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 270,
+      "length": 45,
+      "measured": 269.98649165507254,
+      "visible": 45,
+      "err": 0.013508344927458893,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 270,
+      "length": 65,
+      "measured": 269.99871902823304,
+      "visible": 65,
+      "err": 0.0012809717669597376,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 270,
+      "length": 95,
+      "measured": 269.99807962202,
+      "visible": 71,
+      "err": 0.0019203779800136545,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 314,
+      "length": 25,
+      "measured": 313.9819406266747,
+      "visible": 25,
+      "err": 0.018059373325286288,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 314,
+      "length": 45,
+      "measured": 314.0056153708166,
+      "visible": 45,
+      "err": 0.005615370816599352,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 314,
+      "length": 65,
+      "measured": 314.00903077248984,
+      "visible": 65,
+      "err": 0.009030772489836636,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 314,
+      "length": 95,
+      "measured": 314.0061828003006,
+      "visible": 71,
+      "err": 0.006182800300621238,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    },
+    {
+      "angle": 357.5,
+      "length": 25,
+      "measured": 357.5313476156459,
+      "visible": 25,
+      "err": 0.03134761564592736,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 357.5,
+      "length": 45,
+      "measured": 357.4859529826474,
+      "visible": 45,
+      "err": 0.014047017352595503,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 357.5,
+      "length": 65,
+      "measured": 357.48267681734364,
+      "visible": 65,
+      "err": 0.01732318265635513,
+      "markerRMS": 0.2890922411800603,
+      "clipped": false
+    },
+    {
+      "angle": 357.5,
+      "length": 95,
+      "measured": 357.47966042930045,
+      "visible": 71,
+      "err": 0.02033957069954795,
+      "markerRMS": 0.2890922411800603,
+      "clipped": true
+    }
+  ],
+  "maxErrorDeg": 0.0927313344002414,
+  "maeDeg": 0.02048095287146907
+}

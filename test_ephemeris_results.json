@@ -1,0 +1,12 @@
+{
+  "count": 209,
+  "altitude_filter_deg": [
+    8,
+    80
+  ],
+  "azimuth_max_arcsec": 1.5770230483667547,
+  "azimuth_mae_arcsec": 0.20393319521467695,
+  "altitude_max_arcsec": 0.29629586459236634,
+  "altitude_mae_arcsec": 0.0998888178546849,
+  "kernel": "DE421 direct topocentric Skyfield WGS84 apparent altitude (no refraction). Comparison includes topocentric approximation."
+}
